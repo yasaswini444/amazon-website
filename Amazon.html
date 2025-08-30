@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="Amazon.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous"/>
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/fac54f0bd8.js" crossorigin="anonymous"></script>
+    <!-- Font Awesome 6 CDN -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+ <style>
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+      background-size: 100% 100%;
+      width: 60px;
+      height: 60px;
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 10px;
+    }
+
+    .carousel-control-prev,
+    .carousel-control-next {
+      width: 80px;
+    }
+  </style>
+</head>
+  <body>
+    <div class="bg">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <a class="navbar-brand" href="#">Navbar</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+    <div class="navbar-nav ml-auto">
+      <a class="nav-link active"id="nav-id1" href="#">All <span class="sr-only">(current)</span></a>
+      <a class="nav-link" id="nav-id2" href="#">Fresh</a>
+      <a class="nav-link" id="nav-id3" href="#">Mx Player</a>
+      <a class="nav-link" id="nav-id4" href="#">Sell</a>
+      <a class="nav-link" id="nav-id5" href="#">Bestsellers</a>
+      <a class="nav-link" id="nav-id6" href="#">Today's Deals</a>
+      <a class="nav-link" id="nav-id7" href="#">Mobiles</a>
+      <a class="nav-link" id="nav-id8" href="#">Prime</a>
+      <a class="nav-link" id="nav-id9" href="#">Customer Service</a>
+      <a class="nav-link" id="nav-id10" href="#">New Releases</a>
+      <a class="nav-link" id="nav-id11" href="#">Fashion</a>
+      </div>
+  </div>
+</nav>
+<div id="carouselExampleIndicators" class="carousel slide aheight" data-ride="carousel">
+  <ol class="carousel-indicators">
+    <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+    <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+    <li data-target="#carouselExampleIndicators" data-slide-to="2"></li>
+  </ol>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/OHL/PD25/Payal/GW-Hero-Pc-01_GOLD._CB790067108_.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img2020/2025/PrimeDay/SSH/Leadup/Unrec/PC/Sports_shoes_PC-1._CB789976979_.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img22/CEPC/pd/69/PC_Hero_Asin_3000x1200---Prime-Blue._CB789864568_.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img2020/2025/PrimeDay/SSH/Leadup/Unrec/PC/Tshirts_PC-1._CB789976979_.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/OHL/PD25/Payal/GW-Hero-Pc-01_GOLD._CB790067108_.jpg" class="d-block w-100" alt="...">
+    </div>
+     <div class="carousel-item">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img24/Media/PD25/Teaser/PC_Lead-Up_Asin_3000x1200-PS5._CB789965612_.jpg" class="d-block w-100" alt="...">
+    </div>
+    
+  </div>
+  <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="sr-only">Previous</span>
+  </a>
+  <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="sr-only">Next</span>
+  </a>
+</div>
+
+ <div class="container-fluid">
+            <div class="row">
+                <div class="col-6 col-md-3">
+    <div class="card">
+        <h1 class="head">Appliances for your home| Up to 55% off</h1>
+        <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-372x232----B08RDL6H79._SY232_CB667322346_.jpg" class="refrigerator-img">
+        <p>Air Conditioner</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/B08345R1ZW---372x232._SY232_CB667322346_.jpg" class="refrigerator-img">
+        <p>Refrigerator</p>
+        </div>
+        </div>
+         <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/B07G5J5FYP._SY232_CB667322346_.jpg" class="refrigerator-img">
+        <p>Microwaves</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irfan/GATEWAY/MSO/Appliances-QC-PC-186x116--B08CPQVLZT._SY232_CB667322346_.jpg" class="refrigerator-img">
+        <p>Washing machines</p>
+        </div>
+        </div>
+    <p class="hover-text">See more</p>
+    </div></div>
+ <div class="col-6  col-md-3">
+<div class="card">
+        <h1 class="head">Revamp your home in style</h1>
+        <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/2x/372x232_Home_furnishings_2._SY232_CB555629502_.jpg" class="refrigerator-img">
+        <p>Cushion covers,bedsheets</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/2x/372x232_Home_decor_1._SY232_CB555629502_.jpg" class="refrigerator-img">
+        <p>Figurines, vases & more</p>
+        </div>
+        </div>
+         <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/2x/372x232_Home_storage_1._SY232_CB555629502_.jpg" class="refrigerator-img">
+        <p>Home storage</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG20/Home/2024/Gateway/BTFGW/PCQC/New/2x/372x232_Home_lighting_2_-_Copy._SY232_CB555629502_.jpg" class="refrigerator-img">
+        <p>Lighting solutions</p>
+        </div>
+        </div>
+    <p class="hover-text">See more</p>
+    </div></div>
+    <div class="col-6 col-md-3">
+    <div class="card1">
+        <h1 class="head">Automotive essentials | Up to 60% off </h1>
+        <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Glasscare2x._SY232_CB410830552_.jpg" class="refrigerator-img">
+        <p>Cleaning accessories</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Rim_tyrecare2x._SY232_CB410830552_.jpg" class="refrigerator-img">
+        <p>Tyre & rim care</p>
+        </div>
+        </div>
+         <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Vega_helmet_372x232._SY232_CB405083904_.jpg" class="refrigerator-img">
+        <p>Helmets</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img17/Auto/2020/GW/PCQC/Vaccum2x._SY232_CB410830555_.jpg" class="refrigerator-img">
+        <p>Vaccum cleaner</p>
+        </div>
+        </div>
+    <p class="hover-text">See more</p>
+    </div></div>
+    
+     
+     <div class="col-6  col-md-3">
+<div class="card1">
+        <h1 class="head">Deals revealed | Prime Day</h1>
+     <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IN-Events/Shankhadip/PrimeDay25/PD25_PC_CC_LU2_TDR_2x._SY608_CB789681866_.jpg" class="prime-img">
+    <p class="hover-text">Explore all</p>
+    </div></div>
+     <div class="col-6 col-md-3">
+<div class="card1">
+        <h1 class="head">Starting ₹149 | Headphones   </h1>
+        <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/june/CE/GW/QC/PC/PC_QuadCard_boAt._SY232_CB553870684_.jpg" class="refrigerator-img">
+        <p>Starting ₹249 | boAt</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/june/CE/GW/QC/PC/PC_QuadCard_Boult._SY232_CB553870684_.jpg" class="refrigerator-img">
+        <p>Starting ₹349 | boult</p>
+        </div>
+        </div>
+         <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/june/CE/GW/QC/PC/PC_QuadCard_Noise._SY232_CB553870684_.jpg" class="refrigerator-img">
+        <p>Starting ₹649 | Noise</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/june/CE/MSO/PD3/PC_QuadCard_Zeb_1._SY232_CB570220221_.jpg" class="refrigerator-img">
+        <p>Starting ₹149 | Zebronics</p>
+        </div>
+        </div>
+    <p class="hover-text">See all offers</p>
+    </div></div>
+
+     <div class="col-6 col-md-3">
+<div class="card1">
+        <h1 class="head2">Min. 40% off | Fun toys for little ones | Amazon...</h1>
+        <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/AmazonBrands/GW_CPB_/QC_CC/Baby_toys/baby/QC_PC_372x232_9._SY232_CB563558900_.jpg" class="refrigerator-img mt-0">
+        <p>Min. 40% off | soft toys</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/AmazonBrands/GW_CPB_/QC_CC/Baby_toys/toys/QC_PC_372x232_13._SY232_CB541414575_.jpg" class="refrigerator-img mt-0">
+        <p>Min. 40% off | Indoor games</p>
+        </div>
+        </div>
+         <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/AmazonBrands/GW_CPB_/QC_CC/Baby_toys/toys/QC_PC_372x232_11._SY232_CB541414575_.jpg" class="refrigerator-img mt-0">
+        <p>Min. 40% off | Ride ons</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/AmazonBrands/GW_CPB_/QC_CC/Baby_toys/toys/QC_PC_372x232_16._SY232_CB541411275_.jpg" class="refrigerator-img mt-0">
+        <p>Min. 40% off | outdoor games</p>
+        </div>
+        </div>
+    <p class="hover-text">See all offers</p>
+    </div></div>
+         <div class="col-6  col-md-3">
+    <div class="card1">
+        <h1 class="head">PlayStation 5 Slim & Accessories|NO COST EMI*</h1>
+        <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/VG/Nanditha/BI/QC-4--2x._SY232_CB793233792_.jpg" class="refrigerator-img mt-0">
+        <p>pS5 digital edition</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/VG/Nanditha/BI/QC-3--2x._SY232_CB793233792_.jpg" class="refrigerator-img mt-0">
+        <p>pS5 Slim disc edition</p>
+        </div>
+        </div>
+         <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/VG/Nanditha/BI/QC-1--2x._SY232_CB793233792_.jpg" class="refrigerator-img mt-0">
+        <p>PS5 Slim Fornite digital edition</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img23/VG/Nanditha/BI/QC-6--2x._SY232_CB793243872_.jpg" class="refrigerator-img mt-0">
+        <p>ps5 DualSense Wireless controller</p>
+        </div>
+        </div>
+    <p class="hover-text">See all deals</p>
+    </div></div>
+     <div class="col-6  col-md-3">
+ <div class="card1">
+        <h1 class="head2">Under ₹ 499| Deals on home improvement...  </h1>
+        <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Cleaning_wipes_hi-res_v3._SY232_CB549134196_.jpg" class="refrigerator-img mt-0">
+        <p>under ₹199| cleaning supplies</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Shower_head__hi-res_v3._SY232_CB549134196_.jpg" class="refrigerator-img mt-0">
+        <p>under ₹399| Bathroom accessories</p>
+        </div>
+        </div>
+         <div class="d-flex flex-row justify-content-center">
+        <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Tools__hi-res_v3._SY232_CB549134196_.jpg" class="refrigerator-img mt-0">
+        <p>under ₹499| Home tools</p>
+        </div>
+     <div>
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img18/HomeImprovement/harsmisc/2025/March/Wallpapers__hi-res_v3._SY232_CB549134196_.jpg" class="refrigerator-img mt-0">
+        <p>under ₹299| Wallpapers</p>
+        </div>
+        </div>
+    <p class="hover-text">Explore all</p>
+    </div></div>
+     <div class="card2">
+            <h1 class="head3">Starting 299 | Stylish decor picks <span class="hover-text">See all offers</span></h1>
+       <div id="decorCarousel1" class="carousel slide" data-ride="carousel">
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/81j04-iLfUL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+        <img src="https://m.media-amazon.com/images/I/81MDTTDPtOL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+        <img src="https://m.media-amazon.com/images/I/61+h1Xl-PxL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+          <img src="https://m.media-amazon.com/images/I/51vHuA7QlaL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">  
+          <img src="https://m.media-amazon.com/images/I/61Ud8mLMmHL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                <img src="https://m.media-amazon.com/images/I/51L+df4QUKL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+    </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/51L+df4QUKL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 7">
+        <img src="https://m.media-amazon.com/images/I/61W+l-CokrL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 8">
+         <img src="https://m.media-amazon.com/images/I/61E958YFenL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 9">
+          <img src="https://m.media-amazon.com/images/I/610ESTHqm2L._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 10">
+           <img src="https://m.media-amazon.com/images/I/81e2iTje1nL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 11">
+            <img src="https://m.media-amazon.com/images/I/71QLFfGDZkL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 12">
+      </div>
+    </div>
+    <!-- Add more slides as needed -->
+     <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+     <img src="https://m.media-amazon.com/images/I/81HFFW7CHlL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+     <img src="https://m.media-amazon.com/images/I/71LzG8g73cL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/71pgqCtTwuL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/61g4KdQUV0L._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/51A-xc8fBDL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/6102VvwGY8L._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+      </div>
+     </div>
+  </div>
+
+  <!-- Carousel Controls -->
+  <a class="carousel-control-prev" href="#decorCarousel1" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#decorCarousel1" role="button" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+</div>
+ </div>
+
+  <div class="card2">
+            <h1 class="head3">Up to 50% off | Best buys in furniture <span class="hover-text">See all offers</span></h1>
+       <div id="decorCarousel2" class="carousel slide" data-ride="carousel">
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/61KbBogOOWL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+        <img src="https://m.media-amazon.com/images/I/91GSVX6QU3L._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+        <img src="https://m.media-amazon.com/images/I/81XcdDw2jdL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+          <img src="https://m.media-amazon.com/images/I/81GqiAmYehL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">  
+          <img src="https://m.media-amazon.com/images/I/9151tnEqRkL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+        <img src="https://m.media-amazon.com/images/I/61jScHF7g3L._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+    </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/71RCs3rtYmL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 7">
+        <img src="https://m.media-amazon.com/images/I/611EdqQCtsL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 8">
+         <img src="https://m.media-amazon.com/images/I/71Rh1zCFnGL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 9">
+          <img src="https://m.media-amazon.com/images/I/71QwV5b6S5L._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 10">
+           <img src="https://m.media-amazon.com/images/I/71uRujmmaZL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 11">
+            <img src="https://m.media-amazon.com/images/I/61Z8-YhYwpL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item 12">
+      </div>
+    </div>
+    <!-- Add more slides as needed -->
+     <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+     <img src="https://m.media-amazon.com/images/I/71mtBwmnkKL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+     <img src="https://m.media-amazon.com/images/I/A139BJZrgHL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/71nRN0hDzfL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/71uvTRwZdFL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/61L5eajeL2L._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+    <img src="https://m.media-amazon.com/images/I/81tPigh0BLL._AC_SY400_.jpg" class="img-fluid" style="height: 200px;" alt="Item ">
+      </div>
+     </div>
+  </div>
+
+  <!-- Carousel Controls -->
+  <a class="carousel-control-prev" href="#decorCarousel2" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#decorCarousel2" role="button" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+</div>
+  </div>
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-8">
+      <div class="card-chair d-flex flex-column flex-lg-row align-items-center p-3">
+        <div class="me-lg-4 mb-3 mb-lg-0 text-center">
+          <img src="https://m.media-amazon.com/images/I/81eBVMP9bBL._SX679_.jpg" class="chair-img" />
+        </div>
+        <div class="text-center text-lg-start">
+          <h1 class="head4">Kingsman Furnitures ABEL Rattan Accent</h1>
+          <div class="d-flex justify-content-center justify-content-lg-start mb-2">⭐⭐⭐⭐✰</div>
+          <p class="para-red pt-2">
+            <button class="custom-red">44% off</button> Limited time deal
+          </p>
+          <h1 class="head3">
+            <sup>₹</sup>12,823<sup>00</sup> <span class="span1">₹22,899.00</span>
+          </h1>
+          <button class="custom-yellow m-2">Shop now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+   <div class="card2">
+            <h1 class="head3">Top Sellers in Books for you <span class="hover-text"> See all offers</span></h1>
+       <div id="decorCarousel3" class="carousel slide" data-ride="carousel">
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/91BNEhDBzbL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/81AHTyq2wVL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+
+                  <img src="https://m.media-amazon.com/images/I/71P6V8YdTWL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+                  <img src="https://m.media-amazon.com/images/I/8169sxsiPwL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+                  <img src="https://m.media-amazon.com/images/I/71ph+NXBzZL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+                  <img src="https://m.media-amazon.com/images/I/91eWlSlGMOL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+                  <img src="https://m.media-amazon.com/images/I/81E4iUJ0WyL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+                  <img src="https://m.media-amazon.com/images/I/81g62TdebzL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+
+    </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/81LxC-66EBL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">
+                  <img src="https://m.media-amazon.com/images/I/61NgeA7k5dL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/71sT2YIlxhL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+                  <img src="https://m.media-amazon.com/images/I/51hJp+JtHtL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+                  <img src="https://m.media-amazon.com/images/I/61Eup809H0L._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/71xOa-BI1IL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+                  <img src="https://m.media-amazon.com/images/I/71RsLsGqiML._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/51UWUs5K92L._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+
+      </div>
+    </div>
+    <!-- Add more slides as needed -->
+     <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+      <img src="https://m.media-amazon.com/images/I/81dGKZOtqIL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">
+                  <img src="https://m.media-amazon.com/images/I/71wJzGSci7L._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/81AgoOPzO6L._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+                  <img src="https://m.media-amazon.com/images/I/8196jTFIdLL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+                  <img src="https://m.media-amazon.com/images/I/81OkWjcf4WL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/71c+ReofeoL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+                  <img src="https://m.media-amazon.com/images/I/810IH7xfPRL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/812whWLbqAL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+
+      </div>
+     </div>
+  </div>
+
+  <!-- Carousel Controls -->
+  <a class="carousel-control-prev" href="#decorCarousel3" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#decorCarousel3" role="button" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+</div>
+ </div>
+
+  
+
+ <div class="card2">
+            <h1 class="head3">Popular items this season <span class="hover-text"> See all offers</span></h1>
+       <div id="decorCarousel4" class="carousel slide" data-ride="carousel">
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/31CJyj7a1uL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+                  <img src="https://m.media-amazon.com/images/I/61Q8Hc8RZUL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+                  <img src="https://m.media-amazon.com/images/I/71tgRKPg-EL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+                  <img src="https://m.media-amazon.com/images/I/81CHFmPw-kL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+                  <img src="https://m.media-amazon.com/images/I/81qOD8EZTjL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+                  <img src="https://m.media-amazon.com/images/I/51rpbVmi9XL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+    </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+        <img src="https://m.media-amazon.com/images/I/71p2Z2zekqL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">
+                  <img src="https://m.media-amazon.com/images/I/71MC0412PeL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+
+                  <img src="https://m.media-amazon.com/images/I/61Mv3cWzZeL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+                  <img src="https://m.media-amazon.com/images/I/71sH84u5l2L._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+                  <img src="https://m.media-amazon.com/images/I/71V7XF20XZL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+
+      </div>
+    </div>
+    <!-- Add more slides as needed -->
+     <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+                    <img src="https://m.media-amazon.com/images/I/71wrscZOpuL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+                  <img src="https://m.media-amazon.com/images/I/61XdxIk-mWL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">
+                  <img src="https://m.media-amazon.com/images/I/51aOMH61dyL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+                  <img src="https://m.media-amazon.com/images/I/51VydDACQKS._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+                  <img src="https://m.media-amazon.com/images/I/61YCTFZYjlL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+                  <img src="https://m.media-amazon.com/images/I/71B1Vw0o1xL._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+                  <img src="https://m.media-amazon.com/images/I/51I80en3n0L._AC_SY200_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+      </div>
+     </div>
+  </div>
+
+  <!-- Carousel Controls -->
+  <a class="carousel-control-prev" href="#decorCarousel4" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#decorCarousel4" role="button" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+</div>
+ </div>
+
+
+
+
+
+  <div class="d-flex flex-row justify-content-center">
+        <div class="ama1-card  shadow-lg">
+            <h1 class="ama-head">Starting ₹299 | Action-packed toys for young explorers</h1>
+            <div id="decorCarousel" class="carousel slide" data-ride="carousel">
+                <div class="carousel-inner">
+                  <!-- Slide 1 -->
+                  <div class="carousel-item active">
+                    <div class="d-flex justify-content-around">
+                      <img src="https://m.media-amazon.com/images/I/71WA-ADeP7L._AC_SY195_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+
+                    </div>
+                  </div>
+                  <!-- Slide 2 -->
+                  <div class="carousel-item">
+                    <div class="d-flex justify-content-around">
+                      <img src="https://m.media-amazon.com/images/I/51wC1snUbyL._AC_SY195_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">
+                      
+                    </div>
+                  </div>
+                  <!-- Add more slides as needed -->
+                </div>
+              
+                <!-- Carousel Controls -->
+                <a class="carousel-control-prev" href="#decorCarousel" role="button" data-slide="prev">
+                  <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#decorCarousel" role="button" data-slide="next">
+                  <span class="carousel-control-next-icon"></span>
+                </a>
+              </div>
+            <h1 class="ama-head2 pt-3">lazer Passion toys for kids</h1>
+            <h1 class="ama-head2">3,998 <sub>00</sub> M.R.P <SPAN class="line"> 4,5404.00</SPAN></h1>
+        </div>
+
+
+        <div class="ama1-card shadow-lg">
+            <h1 class="ama-head">Up to 70% Off | Essential Kitchen must-haves</h1>
+            <div id="decorCarousel6" class="carousel slide" data-ride="carousel">
+                <div class="carousel-inner">
+                  <!-- Slide 1 -->
+                  <div class="carousel-item active">
+                    <div class="d-flex justify-content-around">
+                      <img src="https://m.media-amazon.com/images/I/71xKxDQDoEL._AC_SY195_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+
+                    </div>
+                  </div>
+                  <!-- Slide 2 -->
+                  <div class="carousel-item">
+                    <div class="d-flex justify-content-around">
+                      <img src="https://m.media-amazon.com/images/I/61xwxTjcZLL._AC_SY195_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">
+                      
+                    </div>
+                  </div>
+                  <!-- Add more slides as needed -->
+                </div>
+              
+                <!-- Carousel Controls -->
+                <a class="carousel-control-prev" href="#decorCarousel6" role="button" data-slide="prev">
+                  <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#decorCarousel6" role="button" data-slide="next">
+                  <span class="carousel-control-next-icon"></span>
+                </a>
+              </div>
+            <h1 class="ama-head2 pt-3">lazer Passion 3jars 500W juice Mixer Grinder</h1>
+            <h1 class="ama-head2">3,998 <sub>00</sub> M.R.P <SPAN class="line"> 4,5404.00</SPAN></h1>
+        </div>
+
+
+
+        
+        <div class="ama1-card shadow-lg">
+            <h1 class="ama-head">Up to 70% Off | Essential Kitchen must-haves</h1>
+            <div id="decorCarousel7" class="carousel slide" data-ride="carousel">
+                <div class="carousel-inner">
+                  <!-- Slide 1 -->
+                  <div class="carousel-item active">
+                    <div class="d-flex justify-content-around">
+                      <img src="https://m.media-amazon.com/images/I/71J1hkYYPQL._AC_SY195_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+
+                    </div>
+                  </div>
+                  <!-- Slide 2 -->
+                  <div class="carousel-item">
+                    <div class="d-flex justify-content-around">
+                      <img src="https://m.media-amazon.com/images/I/71HIC3-7VeL._AC_SY195_.jpg" class="img-fluid" style="height: 200px;" alt="Item 4">
+                      
+                    </div>
+                  </div>
+                  <!-- Add more slides as needed -->
+                </div>
+              
+                <!-- Carousel Controls -->
+                <a class="carousel-control-prev" href="#decorCarousel7" role="button" data-slide="prev">
+                  <span class="carousel-control-prev-icon"></span>
+                </a>
+                <a class="carousel-control-next" href="#decorCarousel7" role="button" data-slide="next">
+                  <span class="carousel-control-next-icon"></span>
+                </a>
+              </div>
+            <h1 class="ama-head2 pt-3">Hero PLEASURE + VX Scooter Cast Black Booking for EX-Showroom Price</h1>
+            <h1 class="ama-head2"><sup>₹</sup>75,793<sub>00</sub> M.R.P <SPAN class="line"><sup>₹</sup> 4,54904.00</SPAN></h1>
+        </div>
+
+
+ <div class="ama1-card1 shadow-lg">
+            <h1 class="ama-head">Pick up where you Left Off</h1>
+            <div class="d-flex flex-row justify-content-center">
+                <div>
+                    <img src="https://m.media-amazon.com/images/I/51rK53ftnAL._AC_SY95_.jpg" class="img">
+                    <h1 class="ama-head2 pt-2">Thevasa womens sum..</h1>
+                    <h1 class="ama-head2"><sup>₹</sup>799<sub>00</sub></h1>
+                </div>
+                <div>
+                    <img src="https://m.media-amazon.com/images/I/7118+c-kgQL._AC_SY95_.jpg" class="img">
+                    <h1 class="ama-head2 pt-2">Anni Designer wom..</h1>
+                    <h1 class="ama-head2"><sup>₹</sup>799<sub>00</sub></h1>
+                </div>
+            </div>
+               <div class="d-flex flex-row justify-content-center">
+                <div>
+                    <img src="https://m.media-amazon.com/images/I/510fGCRHAjL._AC_SY95_.jpg" class="img">
+                    <h1 class="ama-head2 pt-2">Go Sriki women...</h1>
+                    <h1 class="ama-head2"><sup>₹</sup>799<sub>00</sub></h1>
+                </div>
+                <div>
+                    <img src="https://m.media-amazon.com/images/I/616vWNgAhRL._AC_SY95_.jpg" class="img">
+                    <h1 class="ama-head2 pt-2">Power Sutra pink solid</h1>
+                    <h1 class="ama-head2"><sup>₹</sup>799<sub>00</sub></h1>
+                </div>
+            </div>
+</div></div>
+
+   <div class="card2 pt-3">
+            <h1 class="head3">Shop deals in top categories <span class="hover-text"> See all offers</span></h1>
+    <div id="decorCarousel12" class="carousel slide" data-ride="carousel">
+  <div class="carousel-inner">
+  
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="d-flex justify-content-around">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img21/Wireless/vinambia/PD25uberteaserpagev1/english._CB790682308_.jpg" class="img-fluid" style="height: 200px;" alt="Item 1">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG24/Smart_Watches/PD_25/2x_CEPC_PC_Shoveler_400x400_1._CB791062729_.jpg" class="img-fluid" style="height: 200px;" alt="Item 2">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/PD25/hlo/PC_Shoveler_400x400-eng._CB790388800_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+         <img src="https://images-eu.ssl-images-amazon.com/images/G/31/IMG15/Irshad/PD25/DesktopShoveler_400x400_english._CB790836290_.jpg" class="img-fluid" style="height: 200px;" alt="Item 3">
+      
+           <img src="https://images-eu.ssl-images-amazon.com/images/G/31/2025/Cons/PD25/CentralAssets/PC_Shoveler_400x400._CB790802594_.png" class="img-fluid" style="height: 200px;" alt="Item 3">
+      </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="d-flex justify-content-around">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/2025/Cons/PD25/CentralAssets/PC_Shoveler_400x400._CB790802594_.png" class="img-fluid" style="height: 200px;" alt="Item 4">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/img24/Media/PD25/PC_Shoveler_400x400_Media._CB790688378_.jpg" class="img-fluid" style="height: 200px;" alt="Item 5">
+        <img src="https://images-eu.ssl-images-amazon.com/images/G/31/Img25/PB/PC_Shoveler_400x400_Eng._CB790735787_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/AmazonDevices/PD25/GW/GW_Shovelers/EN_PC_Shoveler_400x400_1X._CB790673020_.jpg" class="img-fluid" style="height: 200px;" alt="Item 6">
+      <img src="https://images-eu.ssl-images-amazon.com/images/G/31/INSLGW/Frame_1171276039._CB790849475_.png" class="img-fluid" style="height: 200px;" alt="Item 6">
+    
+    </div>
+    </div>
+    <!-- Add more slides as needed -->
+  </div>
+
+  <!-- Carousel Controls -->
+  <a class="carousel-control-prev" href="#decorCarousel12" role="button" data-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </a>
+  <a class="carousel-control-next" href="#decorCarousel12" role="button" data-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </a>
+</div></div>
+
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <div class="bottom1">
+        <h1 class="bottom-head">Back to top</h1>
+    </div>
+    <div class="bottom2">
+        <div class="d-flex flex-row justify-center">
+        <div class="col-3 col-md-3">
+            <h1 class="bottom-head2">Get to know Us</h1>
+            <h1 class="bottom-para">About Amazon</h1>
+             <h1 class="bottom-para">Careers</h1>
+              <h1 class="bottom-para">Press Releases</h1>
+               <h1 class="bottom-para">Amazon Science</h1>
+            
+        </div>
+          <div class="col-3 col-md-3">
+            <h1 class="bottom-head2">Connect with us</h1>
+            <h1 class="bottom-para">Facebook</h1>
+             <h1 class="bottom-para">Twitter</h1>
+              <h1 class="bottom-para">  Instagram</h1>
+            
+            
+        </div>
+          <div class="col-3 col-md-3">
+            <h1 class="bottom-head2">Make Money with Us</h1>
+            <h1 class="bottom-para">Sell on Amazon</h1>
+             <h1 class="bottom-para">Sell under Amazon Accelerator</h1>
+             <h1 class="bottom-para">Protect and Build Your Brand</h1>
+             <h1 class="bottom-para">Amazon Global Selling</h1>
+            <h1 class="bottom-para">Supply to Amazon</h1>
+             <h1 class="bottom-para">Become an Affiliate</h1>                  <h1 class="bottom-para">Fulfilment by Amazon</h1>
+          <h1 class="bottom-para">Advertise Your Products</h1>            <h1 class="bottom-para">Amazon Pay on Merchants</h1>
+        </div>
+   <div class="col-3 col-md-3">
+            <h1 class="bottom-head2">Let Us Help You</h1>
+            <h1 class="bottom-para">Your Account</h1>
+             <h1 class="bottom-para">Returns Center</h1>
+              <h1 class="bottom-para">Recalls and Product Safety Alerts</h1>
+               <h1 class="bottom-para">100% Purchase Protection</h1>
+                <h1 class="bottom-para">Amazon App Download</h1>
+                <h1 class="bottom-para">Help</h1>
+                  </div>
+               </div>
+<hr class="hzline">
+<div class="bottom3">
+    <div class="d-flex flex-row justify-center">
+    <div class="col-3">
+    <h1 class="bottom-para mt-2">AbeBooks</h1>
+    <h1 class="bottom-para2 pb-3">Books,art & collections</h1>
+    <h1 class="bottom-para">Shopbop</h1>
+    <h1 class="bottom-para2">Designer</h1>
+    <h1 class="bottom-para2">Fashion</h1>
+    <h1 class="bottom-para2 pb-3">Brands</h1>
+    </div>
+ <div class="col-3 mt-2">
+    <h1 class="bottom-para">Amazon Web Services</h1>
+    <h1 class="bottom-para2">Scalable Cloud</h1>
+     <h1 class="bottom-para2 pb-3">Computing Services</h1>
+
+    <h1 class="bottom-para">Amazon Business</h1>
+    <h1 class="bottom-para2">Everything For</h1>
+    <h1 class="bottom-para2">Your Business</h1>
+    </div>
+
+     <div class="col-3 mt-2">
+    <h1 class="bottom-para mt-2">Audible</h1>
+    <h1 class="bottom-para2">Download</h1>
+     <h1 class="bottom-para2 pb-3">Audio Books</h1>
+
+    <h1 class="bottom-para">Prime Now</h1>
+    <h1 class="bottom-para2">2-Hour Delivery</h1>
+    <h1 class="bottom-para2">on Everyday Items</h1>
+    </div>
+     <div class="col-3 mt-2">
+    <h1 class="bottom-para">IMDB</h1>
+    <h1 class="bottom-para2">Movies, TV</h1>
+     <h1 class="bottom-para2 pb-3">& Celebrities</h1>
+
+    <h1 class="bottom-para">Amazon Prime Music</h1>
+    <h1 class="bottom-para2">100 million songs,ad-<br>
+    free<br>over 15 million podcast</h1>
+    <h1 class="bottom-para2">episodes</h1>
+     </div></div>
+    <h1 class="bottom-para text-center">Conditions of Use& Sale   Privacy Notice  Intrest-Based Ads</h1>
+    <h1 class="bottom-para text-center">1996-2025,Amazon.com,Inc. or its affiliates</h1>
+
+</div>
+</div>
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+           
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div> </body>
+</html>
